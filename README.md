@@ -1,0 +1,2 @@
+# Celestial-Tarot
+Tarot card
